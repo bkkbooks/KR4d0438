@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR4d0438/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR4d0438/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 巴西集
+  date: '2015-08-25 00:09:11.439939'
+  source:
+    repository: kanripo
+    path: KR4d0438
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4d0438_000-WYG.yaml, hash: 'sha256:579ef511900a1464e10be5d37444e3b8fbc68cdf626183eef7ac411de9a3373b'}
+  - {seq: 1, filename: KR4d0438_001-WYG.yaml, hash: 'sha256:38ecb8ede1327c1cff6a9192c24ded35faf1a3d8b9adc08f4ed0e23ffa8ecb9b'}
+  - {seq: 2, filename: KR4d0438_002-WYG.yaml, hash: 'sha256:00a194d9074aca11ea330c5fd48d55a8e2e702ca4f25bd4998649a5fc5c2550a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4d0438_000-WYG.markers.yaml, hash: 'sha256:1fb99e45917f75ed55d781b061a211b0b27cd2dd6b9e25807cec34645c285a9a'}
+  - {seq: 1, role: markers, filename: assets/KR4d0438_001-WYG.markers.yaml, hash: 'sha256:d79d9d461832a82f33bd110b394dcc6258b7b1e4f36048fcf7f504a5e5b56f0f'}
+  - {seq: 2, role: markers, filename: assets/KR4d0438_002-WYG.markers.yaml, hash: 'sha256:bbc592e363c777684408aa14d2f10cb72264ca637d4653f5104bcfa40025a5b1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4d0438_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 384
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4d0438_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 22078
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4d0438_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 21629
+  label: 卷下
+  type: section
+  level: 1
+hash: sha256:ae131e7f8475c3471be17c5bca4413f118dd2f31ecafc8de70b577d64efb9080
